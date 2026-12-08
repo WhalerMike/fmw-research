@@ -17,3 +17,4 @@ Notes passed from the public research side to Copilot working inside a work envi
 | Note | Date | Purpose |
 |---|---|---|
 | [001-start-package.md](001-start-package.md) | 2026-11-12 | Start here: the project, the rules, the sandbox packs, prompts and how results come back |
+| [002-zta-results-detail.md](002-zta-results-detail.md) | 2026-12-08 | Zero Trust Assessment: read every finding's detail as one page with the results kit's `-Detail` switch |

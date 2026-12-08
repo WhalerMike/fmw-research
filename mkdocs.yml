@@ -63,6 +63,7 @@ nav:
   - Copilot InBox:
       - About the InBox: inbox/index.md
       - 001 Start package: inbox/001-start-package.md
+      - 002 Zero Trust Assessment detail: inbox/002-zta-results-detail.md
   - Sources: sources.md
 
 hooks:
